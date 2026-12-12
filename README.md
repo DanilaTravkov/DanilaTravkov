@@ -2,11 +2,9 @@
 
 # Danila Travkov
 
-### Software Engineer · Full-Stack / Frontend Systems
+### Applied AI Engineer · Full-Stack Software Engineer
 
-**5+ years building production software across frontend, backend, cloud, distributed systems, testing, and developer tooling.**
-
-I build complex web products and engineering systems: data-heavy interfaces, dashboards, internal tools, microservice UIs, real-time applications, backend services, cloud/serverless workloads, IoT software, and developer-focused tooling.
+I build AI features for web products with Python, React, and TypeScript. My most recent work at EPAM was a contract analysis assistant that helps legal teams search scanned agreements, find clauses, and compare amendments.
 
 <p>
   <a href="mailto:datravkov@gmail.com">
@@ -24,15 +22,15 @@ I build complex web products and engineering systems: data-heavy interfaces, das
 
 ---
 
-## Engineering profile
+## Recent work at EPAM · AI contract analysis
 
-My strongest area is product-oriented frontend engineering, but I work comfortably across the full system when a feature requires it: APIs, databases, asynchronous messaging, cloud infrastructure, deployment, observability, and automated testing.
+I worked on both the Python services that process contracts and the DIAL Chat interface that legal and compliance teams use to ask questions about them.
 
-- **Frontend systems:** complex React / Next.js / Angular applications, dashboards, real-time views, large datasets, design systems, microfrontends, performance optimization.
-- **Backend & distributed systems:** Node.js, Java/Spring, Python/Django, REST/GraphQL/WebSocket APIs, event-driven services, messaging, authentication and authorization.
-- **Cloud & infrastructure:** AWS, containerized workloads, Kubernetes, CI/CD, serverless systems, infrastructure automation.
-- **Engineering beyond web:** IoT, Raspberry Pi, graphics/data visualization, audio processing, desktop/mobile projects, computer vision and ML-oriented coursework/projects.
-- **Developer tooling & AI:** AI-assisted development workflows, MCP/RAG experimentation, developer automation, and work on a DSL aimed at making UI code more efficient for LLM-based generation.
+- **Document ingestion and retrieval:** Integrated Azure AI Vision OCR for scanned agreements. Refined chunking, metadata, retrieval settings, and prompts so the assistant could answer from relevant contract passages.
+- **Agent workflow:** Implemented a Python ReAct loop that selects document search and clause extraction tools and looks for more evidence when needed. Added input validation, iteration limits, timeouts, and error handling so unsuccessful calls wouldn't keep repeating.
+- **AI product UI:** Extended DIAL Chat to stream answers and show tool progress, source passages, and failures. Integrated the workflow with DIAL Gateway's existing access controls, usage limits, and telemetry.
+
+In an earlier EPAM project, I built React/TypeScript features for a restaurant CRM and contributed to its Python backend and AWS infrastructure. I used Codex, GitHub Copilot, and MCP in the development workflow. Before that, I built real-time trading interfaces at LimeAcademy and optimized React rendering for WebSocket updates at Asteriosoft.
 
 ---
 
@@ -58,11 +56,12 @@ My strongest area is product-oriented frontend engineering, but I work comfortab
 
 | Area | Technologies |
 |---|---|
-| **Languages** | TypeScript, JavaScript, Java, Python, SQL, Bash |
+| **Applied AI** | DIAL, Azure AI Vision OCR, RAG, document ingestion and retrieval, ReAct, tool calling, streaming AI interfaces |
+| **Languages** | Python, TypeScript, JavaScript, Java, SQL, Bash |
 | **Frontend** | React, Next.js, Angular, Redux Toolkit, Zustand, Effector, TanStack/React Query, React Hook Form, RxJS |
 | **UI / styling** | Tailwind CSS, Sass/SCSS, CSS Modules, shadcn/ui, Radix UI, Material UI, Ant Design, Ring UI, Framer Motion |
-| **Backend** | Node.js, Express, NestJS, Spring Boot, Spring Security, Django, Django REST Framework |
-| **Data** | PostgreSQL, MongoDB, InfluxDB, SQLite, DynamoDB |
+| **Backend** | FastAPI, Node.js, Express, NestJS, Spring Boot, Spring Security, Django, Django REST Framework |
+| **Data** | PostgreSQL, MongoDB, InfluxDB, SQLite, DynamoDB, pgvector |
 | **Cloud / infrastructure** | AWS, Docker, Kubernetes, Helm, Kustomize, Terraform, Vercel |
 | **Testing** | Jest, Playwright, Selenium, Jasmine, JUnit, Storybook |
 | **CI/CD** | GitHub Actions, GitLab CI/CD |
@@ -74,7 +73,7 @@ My strongest area is product-oriented frontend engineering, but I work comfortab
 
 ### Languages & runtimes
 
-TypeScript · JavaScript · Java · Python · Go · C++ · C# · Kotlin · Rust · PHP · SQL · Bash · HTML5 · CSS3
+TypeScript · JavaScript · Java · Python · Go · C++ · SQL · Bash · HTML5 · CSS3
 
 ### Frontend engineering
 
@@ -134,10 +133,6 @@ D3.js · Chart.js · ag-Grid
 
 NumPy · Pandas · Matplotlib · OpenCV
 
-### Systems, graphics, IoT & non-web engineering
-
-Go · C++ · C# · Kotlin · Rust
-
 Raspberry Pi · MQTT · sensor/actuator systems · concurrent/multiprocess handlers · software hardware simulators
 
 OpenGL · WAV processing · digital audio filtering
@@ -146,9 +141,9 @@ Jetpack Compose · WCF / WPF
 
 ### AI-assisted engineering & developer tooling
 
-OpenAI / Codex · Whisper · MCP · RAG-oriented workflows
+Codex · GitHub Copilot · MCP · Whisper
 
-GitHub Copilot · Cursor · Continue · Cody · GitLab Duo · Amazon Q
+Cursor · Continue · Cody · GitLab Duo · Amazon Q
 
 AI-assisted code generation, repository context engineering, tool-using agents, structured prompts/skills, and DSL experimentation for LLM-oriented UI development
 
@@ -165,6 +160,10 @@ CI/CD · DevOps · UML · object-oriented design · event-driven design · softw
 ---
 
 ## Selected engineering work
+
+### [AI Generation Queue](https://github.com/DanilaTravkov/AI-Generation-Queue)
+
+A frontend prototype for tracking AI generation jobs. The queue and global status bar share state, and interrupted jobs return to the queue on reload. Processing is simulated; the demo runs up to two mock jobs at once.
 
 ### Mass-production operations platform
 
@@ -251,7 +250,6 @@ C++ audio-processing framework for reading signal/sine-table inputs and generati
     src="profile-summary-card-output/github_dark/0-profile-details.svg"
     alt="GitHub profile details"
   />
-
   <br/><br/>
 
   <img
@@ -284,7 +282,7 @@ C++ audio-processing framework for reading signal/sine-table inputs and generati
 
 ## Current direction
 
-I am especially interested in work that sits between **product engineering and systems engineering**: complex user-facing applications backed by strong architecture, reliable APIs, cloud infrastructure, automation, and increasingly AI-assisted development workflows.
+I'm looking for applied AI and full-stack roles where I can work on both the AI workflow and the product people use. I'm particularly interested in document intelligence, retrieval quality, and how a UI can make an agent's progress and sources easy to inspect.
 
 Alongside product work, I am developing a DSL-oriented research project focused on reducing the amount of source code and context LLMs need to understand and generate modern JavaScript/TypeScript UI applications.
 
