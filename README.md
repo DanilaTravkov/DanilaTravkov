@@ -24,11 +24,11 @@ I build AI features for web products with Python, React, and TypeScript. My most
 
 ## Recent work at EPAM · AI contract analysis
 
-I worked on both the Python services that process contracts and the DIAL Chat interface that legal and compliance teams use to ask questions about them.
+I worked on both the Python services that process contracts and the React and TypeScript chat interface that legal and compliance teams use to ask questions about them.
 
-- **Document ingestion and retrieval:** Integrated Azure AI Vision OCR for scanned agreements. Refined chunking, metadata, retrieval settings, and prompts so the assistant could answer from relevant contract passages.
-- **Agent workflow:** Implemented a Python ReAct loop that selects document search and clause extraction tools and looks for more evidence when needed. Added input validation, iteration limits, timeouts, and error handling so unsuccessful calls wouldn't keep repeating.
-- **AI product UI:** Extended DIAL Chat to stream answers and show tool progress, source passages, and failures. Integrated the workflow with DIAL Gateway's existing access controls, usage limits, and telemetry.
+- **Document ingestion and retrieval:** Built a Python ingestion pipeline with Azure AI Vision OCR for scanned agreements. Refined the retrieval-augmented generation (RAG) pipeline, including chunking, metadata, retrieval settings, and prompts, so answers could reference source passages.
+- **Agent workflow:** Implemented a Python ReAct agent with LangGraph and LLM tool calling to search documents, extract clauses, and retrieve more evidence when needed. Added input validation, iteration limits, timeouts, and error handling so unsuccessful calls wouldn't keep repeating.
+- **AI product UI:** Extended the React and TypeScript chat interface to stream answers and show tool progress, source passages, and failures. Integrated existing access controls, usage limits, and telemetry.
 
 In an earlier EPAM project, I built React/TypeScript features for a restaurant CRM and contributed to its Python backend and AWS infrastructure. I used Codex, GitHub Copilot, and MCP in the development workflow. Before that, I built real-time trading interfaces at LimeAcademy and optimized React rendering for WebSocket updates at Asteriosoft.
 
@@ -56,7 +56,7 @@ In an earlier EPAM project, I built React/TypeScript features for a restaurant C
 
 | Area | Technologies |
 |---|---|
-| **Applied AI** | DIAL, Azure AI Vision OCR, RAG, document ingestion and retrieval, ReAct, tool calling, streaming AI interfaces |
+| **AI** | LangGraph, ReAct, LLM tool calling, RAG, Azure AI Vision OCR, MCP, Letta (MemGPT), LLM-as-OS, agent memory and context management, Codex/ChatGPT, Claude, DeepSeek, GitHub Copilot |
 | **Languages** | Python, TypeScript, JavaScript, Java, SQL, Bash |
 | **Frontend** | React, Next.js, Angular, Redux Toolkit, Zustand, Effector, TanStack/React Query, React Hook Form, RxJS |
 | **UI / styling** | Tailwind CSS, Sass/SCSS, CSS Modules, shadcn/ui, Radix UI, Material UI, Ant Design, Ring UI, Framer Motion |
