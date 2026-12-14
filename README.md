@@ -22,7 +22,7 @@ I build AI features for web products with Python, React, and TypeScript. My most
 
 ---
 
-## Recent work at EPAM · AI contract analysis
+## Recent work · AI contract analysis
 
 I worked on both the Python services that process contracts and the React and TypeScript chat interface that legal and compliance teams use to ask questions about them.
 
